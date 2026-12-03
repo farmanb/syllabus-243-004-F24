@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="schedule" label="schedule">
+  <title>Schedule</title>
+  <table xml:id="schedule-table">
+    <title>Weekly Schedule (the instructor reserves the right to modify the schedule as needed)</title>
+    <tabular width="100%" halign="left" valign="top" top="minor">
+      <col width="17%"/>
+      <col width="38%"/>
+      <col width="45%"/>
+      <row header="yes" bottom="medium">
+        <cell>Date</cell>
+        <cell>Topic</cell>
+        <cell>Homework</cell>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Sep 5</cell>
+        <cell>
+          <line>Three-Dimensional Coordinate Systems (<section-mark/> 12.1)</line>
+          <line>Vectors (<section-mark/> 12.2)</line>
+        </cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Tue, Sep 10</cell>
+        <cell><p>The Dot Product (<section-mark/> 12.3)</p></cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Sep 12</cell>
+        <cell>
+          <line>The Cross Product (<section-mark/> 12.4)</line>
+          <line>Curves Defined by Parametric Equations (<section-mark/> 10.1)</line>
+        </cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Tue, Sep 17</cell>
+        <cell><p>Equations of Lines and Planes (<section-mark/> 12.5)</p></cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Sep 19</cell>
+        <cell>
+          <line>Conic Sections (<section-mark/> 10.5)</line>
+          <line>Cylinders and Quadric Surfaces (<section-mark/> 12.6)</line>
+        </cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Tue, Sep 24</cell>
+        <cell><p>Review</p></cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Sep 26</cell>
+        <cell><p><alert>Exam 1</alert></p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Tue, Oct 1</cell>
+        <cell>
+          <line>Functions of Several Variables (<section-mark/> 14.1)</line>
+          <line>Limits and Continuity (<section-mark/> 14.2)</line>
+        </cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Oct 3</cell>
+        <cell>
+          <line>Double Integrals over Rectangles (<section-mark/> 15.1)</line>
+          <line>Iterated Integrals and Fubini’s Theorem (<section-mark/> 15.2)</line>
+        </cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Tue, Oct 8</cell>
+        <cell>
+          <line>Iterated Integrals and Fubini’s Theorem (<section-mark/> 15.2)</line>
+          <line>Polar Coordinates (<section-mark/> 10.3)</line>
+          <line>Double Integrals in Polar Coordinates (<section-mark/> 15.3)</line>
+        </cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Oct 10</cell>
+        <cell><p>Triple Integrals (<section-mark/> 15.6)</p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Tue, Oct 15</cell>
+        <cell><p>Review</p></cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Oct 17</cell>
+        <cell><p><alert>Exam 2</alert></p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Tue, Oct 22</cell>
+        <cell>
+          <line>Applications of Double Integrals (<section-mark/> 15.4)</line>
+          <line>Applications of Triple Integrals (<section-mark/> 15.6)</line>
+          <line>Triple Integrals in Cylindrical Coordinates (<section-mark/> 15.7)</line>
+        </cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Thu, Oct 24</cell>
+        <cell><p>Triple Integrals in Spherical Coordinates (<section-mark/> 15.8)</p></cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Fri, Oct 25</cell>
+        <cell><p><alert>Last day to drop courses or resign with <q>W</q> grades</alert></p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Tue, Oct 29</cell>
+        <cell>
+          <line>Vector Functions and Space Curves (<section-mark/> 13.1)</line>
+          <line>Derivatives &amp; Integrals Of Vector Functions (<section-mark/> 13.2)</line>
+        </cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Oct 31</cell>
+        <cell>
+          <line>Arc Length and Curvature (<section-mark/> 13.3)</line>
+          <line>Motion in Space: Velocity and Acceleration (<section-mark/> 13.4)</line>
+        </cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Tue, Nov 5</cell>
+        <cell><p>Review</p></cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Nov 7</cell>
+        <cell><p><alert>Exam 3</alert></p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Tue, Nov 12</cell>
+        <cell><p>Review</p></cell>
+        <cell/>
+      </row>
+      <row bottom="minor">
+        <cell>Wed, Nov 13</cell>
+        <cell>
+          <line><alert>Final Exam</alert></line>
+          <line><alert>7 <init>PM</init> <ndash/> 8 <init>PM</init></alert></line>
+          <line><alert>IESB 318</alert></line>
+        </cell>
+        <cell/>
+      </row>
+      <row bottom="major">
+        <cell>Thu, Nov 14</cell>
+        <cell><p><alert>Last Day of Classes</alert></p></cell>
+        <cell/>
+      </row>
+    </tabular>
+  </table>
+</section>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="student_learning_outcomes" xmlns:xi="http://www.w3.org/2001/XInclude">
+<subsection xml:id="student_learning_outcomes" label="student_learning_outcomes" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Student Learning Outcomes</title>
-  <p >
+  <p>
     The student will become proficient in vectors and the geometry of space, vector functions, and multiple integration.
     This proficiency will be demonstrated by satisfactorily completing a series of exams and homework assignments.
   </p>

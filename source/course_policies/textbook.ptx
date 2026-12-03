@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="textbook">
+<subsection xml:id="textbook" label="textbook">
   <title>Textbook</title>
-  <assemblage>
+  <assemblage xml:id="required_textbook">
     <title>Required Textbook</title>
     <p>
-      <pubtitle>Calculus: Early Transcendentals</pubtitle>, <m>9^\text{th}</m> Edition, by James Stewart, Daniel Clegg, Saleem Watson.
-      <init>ISBN</init>: 1-337-61392-4.
+      <pubtitle><custom ref="book"/></pubtitle>, <custom ref="edition"/> edition, by <custom ref="author"/>, <init>ISBN</init> <custom ref="ISBN"/>.
     </p>
   </assemblage>
+
 </subsection>

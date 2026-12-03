@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<subsection xml:id="BARC">
+<subsection xml:id="BARC" label="BARC" component="BARC">
   <title>BARC</title>
+
   <p>
     Free tutoring sessions held by the <term>BARC</term>, Wyly Tower room 225, are open to anyone on a walk-in or Zoom-In basis.
     Sessions will begin the second week of classes.

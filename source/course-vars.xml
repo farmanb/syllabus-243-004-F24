@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Per-course values. Each <custom ref="name"/> in the source is replaced by the matching <custom name="name"> below. -->
+<customizations>
+  <custom name="courseno">243</custom>
+  <custom name="sectionno">004</custom>
+  <custom name="term">Fall</custom>
+  <custom name="year">2024</custom>
+  <custom name="withdraw">Friday, October 25</custom>
+  <custom name="honorific"><abbr>Dr.</abbr></custom>
+  <custom name="firstname">Blake</custom>
+  <custom name="lastname">Farman</custom>
+  <custom name="department">Mathematics and Statistics</custom>
+  <custom name="institution">Louisiana Tech University</custom>
+  <custom name="phone">318.257.2951</custom>
+  <custom name="email">bfarman@latech.edu</custom>
+  <custom name="website"><url href="https://blakefarman.phd"/></custom>
+  <custom name="office">Nethken 235</custom>
+  <custom name="book">Calculus: Early Transcendentals</custom>
+  <custom name="author">James Stewart, Daniel Clegg, Saleem Watson</custom>
+  <custom name="edition"><m>9^\text{th}</m></custom>
+  <custom name="ISBN">1-337-61392-4</custom>
+  <custom name="exam1">Thursday, September 26</custom>
+  <custom name="exam2">Thursday, October 17</custom>
+  <custom name="exam3">Thursday, November 7</custom>
+  <custom name="finalexam">Wednesday, November 13</custom>
+</customizations>

@@ -1,5 +1,5 @@
-# Math 243 - 004 : Calculus II
-## Fall 2025
+# Math 243 - 004 : Calculus III
+## Fall 2024
 ### Louisiana Tech University
 
 Syllabus
